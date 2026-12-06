@@ -11,13 +11,13 @@
   "description": "JARVIS-style personal command system",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "icon-192-v2.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "icon-512-v2.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
@@ -31,53 +31,9 @@
   ],
   "shortcuts": [
     {
-      "name": "🧹 Daily Walk",
-      "short_name": "Walk",
-      "url": "./?q=walk",
-      "icons": [
-        {
-          "src": "icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "₹ Spend",
-      "short_name": "Spend",
+      "name": "Expense",
+      "short_name": "₹ Expense",
       "url": "./?q=expense",
-      "icons": [
-        {
-          "src": "icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "✔ Task",
-      "short_name": "Task",
-      "url": "./?q=task",
-      "icons": [
-        {
-          "src": "icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "🔁 Daily items",
-      "short_name": "Daily",
-      "url": "./?q=daily",
-      "icons": [
-        {
-          "src": "icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "📝 Note",
-      "short_name": "Note",
-      "url": "./?q=note",
       "icons": [
         {
           "src": "icon-192.png",
